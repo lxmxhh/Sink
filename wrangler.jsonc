@@ -15,10 +15,10 @@
   "upload_source_maps": true,
   "observability": {
     "logs": {
-      "enabled": true
+      "enabled": false
     },
     "traces": {
-      "enabled": true
+      "enabled": false
     }
   },
   "ai": {
