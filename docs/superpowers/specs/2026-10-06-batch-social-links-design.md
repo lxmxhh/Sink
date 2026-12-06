@@ -2,7 +2,7 @@
 
 ## Approved direction
 
-Use the first displayed mockup: a centered dialog opened by a Batch Generate button beside Create Link. Reference: `/Users/samxu/.codex/generated_images/01a08f91-7f7e-7821-9ee6-2743c15e1add/exec-0d5ed278-c3b7-433e-8ba1-40654ccb3cc9.png`.
+Use the first displayed mockup: a centered dialog opened by a Batch Generate button beside Create Link. Reference: the generated design mockup (first displayed option), kept outside the repository.
 
 Preserve the current Sink dashboard shell and design system, not the older background in the mockup. Use ResponsiveModal: centered desktop dialog and mobile drawer. Support dark mode, keyboard focus, and vertically scrollable results without horizontal scrolling.
 
@@ -17,12 +17,12 @@ Preserve the current Sink dashboard shell and design system, not the older backg
 
 ## URL rules
 
-| Platform | Suffix | utm_source |
-| --- | --- | --- |
-| X | -x | x |
-| Facebook | -fb | facebook |
-| Instagram | -ig | instagram |
-| LinkedIn | -li | linkedin |
+| Platform  | Suffix | utm_source |
+| --------- | ------ | ---------- |
+| X         | -x     | x          |
+| Facebook  | -fb    | facebook   |
+| Instagram | -ig    | instagram  |
+| LinkedIn  | -li    | linkedin   |
 
 Set `utm_medium=social` and `utm_campaign` to the trimmed campaign or base slug. Replace existing values of these three managed UTM keys. Preserve unrelated query parameters, `utm_term`, `utm_content`, and fragments. Use URL-aware parsing and encoding.
 
